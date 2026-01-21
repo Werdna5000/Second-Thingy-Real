@@ -1,0 +1,22 @@
+.title {
+  font-style: italic;
+  color: pink;
+  font-size: 60px;
+  font-family: Verdana;
+}
+
+/* heading */
+th {
+  color: orange;
+  font-size: 35px;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+/* content */
+td {
+  color: blue;
+  font-size: 30px;
+  text-align: center;
+  font-family: sans-serif;
+}
